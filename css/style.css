@@ -1,0 +1,872 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+ html,body {
+  background-color: #ffffff;
+  overflow-x: hidden;
+  position: relative;
+ 
+}
+
+li {
+   list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+font-face{
+  font-family: happy;
+  src: url(../font/Poppins\ \(1\)/);
+}
+body h1 ,h2,h3,h4,h5{
+font-family: happy;
+font-weight: 700;
+}
+
+
+
+img,
+video {
+   object-fit: cover; 
+   width: 100%; 
+   height: 100%; 
+}
+
+.main-navigation{
+  
+ 
+  background-color: #ffffff;
+  box-shadow: 2px 2px 2px 2px rgb(193, 193, 233);
+  
+}
+.heading h1{
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.but button{
+  width: 30px;
+  font-size: 1.5rem;
+  background: transparent;
+  margin-right: 10px;
+  box-shadow:1px 1px 1px 1px #1977cc;
+  
+  
+  
+}
+
+
+
+.about h3{
+  font-size: 2.5rem;
+}
+
+.about p{
+  font-size: 1rem;
+}
+
+.feature{
+  font-size: 3.3rem;
+}
+.feature-content{
+  width: 230px;
+}
+.icon{
+  height: 900px;
+  background-color: #f1f7fc;
+}
+.icon-content{
+  width: 290px;
+  height: 160px;
+  background-color: #ffffff;
+  margin-bottom: 50px;
+}
+
+.ankar{
+  background-color:#1977cc ;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  align-content: center;
+  position: relative;
+  top: -20px;
+  left: 120px;
+
+  
+  
+
+}
+.ankar a{
+  color: #ffffff;
+  font-size: 1.5rem;
+  align-content: center;
+}
+
+
+.icon-container h4{
+  font-size: 1.8rem;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.icon-container p{
+  font-size: 1.5rem;
+}
+
+.image a{
+  font-size: 3.5rem;
+  position: relative;
+  top: -140px;
+  left: 120px;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+  
+}
+
+
+
+
+.icon-content {
+  opacity: 0; 
+  transform: translateY(20px); 
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out; 
+}
+
+.icon-content.show {
+  opacity: 1; 
+  transform: translateY(0); 
+}
+
+
+.icon-content:nth-child(1) {
+  transition-delay: 0.9s;
+}
+
+.icon-content:nth-child(2) {
+  transition-delay: 0.7s;
+}
+
+.icon-content:nth-child(3) {
+  transition-delay: 0.7s;
+}
+
+.icon-content:nth-child(4) {
+  transition-delay: 0.9s;
+}
+
+
+.icon-content {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.9s ease-out, transform 5s ease-out;
+}
+
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.icon-content {
+  animation: fadeInUp 5s ease-in-out forwards;
+}
+
+
+.services h2{
+  font-size: 2.5rem;
+}
+.services p{
+  font-size: 1.1rem;
+  text-align:center ;
+  line-height: 1.7rem;
+  margin: 30px;
+}
+
+.mete{
+  width: 300px;
+  height: 400px;
+  text-align: center;
+  align-content: center;
+  border: 1px solid rgb(172, 165, 165);
+  margin: 20px 0px 20px 0px;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 20px;
+  transition: border-color 0.3s ease;
+  
+  
+  
+}
+
+
+.mete:hover {
+  background-color: blue;  
+  color: white;  
+  transition: all 0.3s ease; 
+}
+
+.mete:hover{
+  background-color: #1977cc;
+}
+
+.mete2 a {
+  
+  
+  font-size: 3rem;
+  box-shadow: 0px 0px 5px 5px #1977cc;
+  color: #f1f7fc;
+  background-color: #1977cc;
+  
+}
+
+.mete h4{
+  padding-top: 30px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+.mete p{
+  
+  padding-top: 20px;
+  font-size: 1rem;
+  line-height: 1.7rem;
+}
+
+.mete {
+  opacity: 0; 
+  transform: translateY(30px); 
+  animation: fadeInUp 0.6s ease-out forwards; 
+}
+
+.mete2 {
+  
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+
+.department h2{
+  font-size: 2.5rem;
+
+}
+.para{
+  font-size: 1.1rem;
+}
+
+
+.list ul{
+  padding: 10px 0px 40px 20px;
+  font-size: 1.1rem;
+  color:rgb(87, 84, 84);
+  font-weight: bold;
+  line-height: 4rem;
+  cursor: pointer;
+}
+.list ul li:hover{
+  background-color: #1977cc;
+}
+.nostrum h3{
+  font-size: 1.9rem;
+
+}
+.omnis{
+  font-style: italic;
+}
+.extra{
+  color: rgb(18, 1, 1);
+}
+
+.list div, .nostrum, .list img {
+  opacity: 0; 
+  transform: translateY(30px); 
+  animation: fadeInUp 0.8s ease-out forwards; 
+}
+
+
+
+
+
+.doctor h2{
+font-size: 2.5rem;
+}
+.doctorimg img{
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+  
+.doctorimg{
+  
+  height: 400px;
+  text-align: center;
+  align-content: center;
+  border: 0px solid rgb(172, 165, 165);
+  margin: 20px 0px 40px 0px;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 20px;
+  transition: border-color 0.3s ease;
+  box-shadow: 7px 7px 10px 10px  rgb(203, 215, 237);
+  
+  
+}
+.menu li{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #b9d7f0;
+  align-content: center;
+}
+ 
+.menu ul {
+  gap: 20px;
+}
+
+
+
+.Medical{
+  background-image: url(../image/illustration/hero-bg\ \(2\).jpg);
+  
+    
+    background-size: cover; 
+    background-position: center center; 
+    background-repeat: no-repeat; 
+    
+    
+  }
+  
+  .welcome h2{
+    font-size:3rem ;
+    font-weight: bold;
+  }
+
+  .welcome p{
+    font-size:1.5rem ;
+    
+  }
+  .choose{
+    height: 600px;
+    background-color: #1977cc;
+    color: #ffffff;
+    border-radius: 8px;
+    align-items: center;
+
+  }
+  .choose h3{
+    font-size: 2.5rem;
+    font-weight: bold;
+    padding: 30px;
+    
+    
+  }
+  .choose p{
+    font-size: 1.1rem;
+    line-height: 1.6rem;
+    padding: 0px 20px 30px 30px;
+  }
+  .choose button{
+    height: 50px;
+    width: 160px;
+    margin-left: 70px;
+    border-radius: 30px;
+    background-color: #4792d6;
+    font-size: 1.2rem;
+  }
+
+  .choose1{
+    height: 350px;
+    background-color:#ffffff;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 7px 0px 7px 7px rgb(196, 196, 232);
+
+  }
+  .choose1 a i{
+    font-size: 3rem;
+    
+  }
+  .choose1 h4{
+    padding: 20px;
+    font-size: 1.7rem;
+    color: #455f77;
+  }
+  .choose1 p{
+    line-height: 1.4rem;
+    padding: 0px 20px 0px 20px ;
+  }
+  
+  .welcome h2, .welcome p {
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+  }
+  
+  .welcome h2 {
+    animation-delay: 0.4s; 
+  }
+  
+  .welcome p {
+    animation-delay: 0.6s; 
+  }
+  
+  .choose, .choose1 {
+    opacity: 0;
+    animation: fadeIn 1.2s forwards;
+    animation-delay: 1.4s; 
+  }
+  
+  .choose1 {
+    animation-delay: 1.7s; 
+  }
+  
+  .choose1 i, .choose1 h4, .choose1 p {
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+  }
+  
+  .choose1 i {
+    animation-delay: 2;
+  }
+  
+  .choose1 h4 {
+    animation-delay: 3s;
+  }
+  
+  .choose1 p {
+    animation-delay: 4s;
+  }
+  
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+ .gallary-img h3{
+  font-size: 2.5rem;
+
+ }
+
+ .gallary-img p{
+  font-size: 1.2rem;
+
+ }
+
+ .gallary {
+  cursor: pointer;
+ }
+ 
+.gallery-1 img {
+  transition: transform 0.3s ease-in-out; 
+}
+
+
+.gallery-1 img:hover {
+  transform: scale(1.1); 
+}
+footer{
+  background-color: #f1f7fc;
+  padding-left: 10px;
+}
+.footer1 h4{
+  font-size: 2rem;
+  font-weight: bold;
+  padding-left: 23px;
+}
+.footer2 h4{
+  font-size: 1.8rem;
+  font-weight: 900;
+
+}
+.footer2 ul{
+  padding-left: 10px;
+  line-height: 1.5rem;
+
+}
+.footer1 ul {
+  gap: 15px;
+  padding-left: 23px;
+}
+
+
+
+.footer1 li{
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgb(206, 203, 203);
+  border-radius: 50%;
+  align-content: center;
+  text-align: center;
+  
+}
+.testimonal h2{
+  padding: 60px 0px 20px 20px;
+  font-size: 2rem;
+  font-weight: bold;
+
+}
+.testimonal p{
+  font-size: 1.2rem;
+  padding-left: 20px;
+}
+.testimonal2 img{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+
+}
+.testimonal{
+  padding-bottom: 30px;
+  background-color: #ffffff;
+  border: 1px solid rgb(182, 176, 176);
+  border-radius: 10px;
+  margin-bottom: 70px;
+  box-shadow:5px 5px 5px 2px #a3ccf0;
+}
+
+.testimonal2{
+  height: 400px;
+  padding-top: 20px;
+  padding-bottom: 30px;
+  background-color: #ffffff;
+  border: 1px solid rgb(182, 176, 176);
+  border-radius: 10px;
+  margin-bottom: 70px;
+  box-shadow:5px 5px 5px 2px #a3ccf0;
+}
+textarea{
+  width: 100%;
+}
+
+
+.tex-btn button{
+  width: 200px;
+  height: 50px;
+  border-radius: 40px;
+}
+.Appointment h2{
+  font-size: 2.5rem;
+}
+.Appointment p{
+  font-size: 1.2rem;
+}
+
+
+.homee a{
+  text-decoration: none;
+  color: rgb(96, 95, 95);
+  font-size: 1.1rem;
+  
+}
+
+
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+@media(min-width:768px){
+
+  .icon{
+    height: 900px;
+    background-color: #f1f7fc;
+  }
+  .icon-content{
+    width: 230px;
+    height: 190px;
+    background-color: #ffffff;
+    margin: 50px;
+    
+    
+  }
+
+  .feature-content{
+    width: 500px;
+  }
+
+  .feature{
+    font-size: 4rem;
+  }
+
+ 
+  .ankar{
+    align-content: center;
+    position: relative;
+    top: -20px;
+    left: 80px;
+  }
+  .image a{
+    font-size: 5rem;
+    position: relative;
+    top: -270px;
+    left: 300px;
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+    
+  }
+
+  .mete{
+    margin:10px 0px 0px 60px ;
+  }
+
+  .doctorimg{
+  
+    height: 250px;
+  }
+
+  .doctorimg img{
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+  }
+
+  .choose{
+    height: 330px;
+   
+  }
+  .choose1{
+    height: 250px;
+   }
+
+  .choose button{
+   
+    margin-left: 250px;
+  }
+
+  .welcome{
+    padding-left: 35px;
+  }
+
+  
+  .testimonal  h4,h6,p{
+    padding-left: 30px;
+  }
+  .testimonal h4{
+    padding: 30px;
+  }
+  .testimonal2{
+    height: 300px;
+    padding: 30px;
+  }
+  .tex-btn{
+  
+    padding-left: 250px;
+    
+  }
+
+}
+
+
+
+
+
+@media(min-width:1024px){
+
+  
+
+  .main-navigation {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 2px 2px 2px 2px rgb(193, 193, 233);
+    z-index: 1000; /* optional, ensures it stays above other elements */
+  }
+  
+
+  .feature-content{
+    width: 400px;
+  }
+  .about{
+    padding-left: 50px;
+  }
+
+  .image a{
+    font-size: 5rem;
+    position: relative;
+    top: -270px;
+    left: 100px;
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+    
+  }
+
+  .icon-content{
+    width: 200px;
+    height: 160px;
+    background-color: #ffffff;
+    margin: 50px;
+    
+    
+  }
+
+  .ankar{
+    align-content: center;
+    position: relative;
+    top: -20px;
+    left: 75px;
+  }
+
+  .mete{
+    width: 270px;
+  }
+
+  .choose{
+    height: 600px;
+   
+  }
+  .choose1{
+    height: 500px;
+   }
+
+  .choose button{
+   
+    margin-left: 100px;
+  }
+
+  .welcome{
+    padding-left: 35px;
+  }
+  .homee ul{
+    align-items: center;
+    
+  }
+
+  .icon{
+    height: 600px;
+    background-color: #f1f7fc;
+  }
+
+  .list ul li{
+    width: 200px;
+  }
+  .nostrum{
+    padding-right: 40px;
+  }
+  .testimonal2{
+    height: 400px;
+    padding: 30px;
+    margin-left: 30px;
+  }
+  .tex-btn{
+  
+    padding-left: 380px;
+    
+  }
+
+}
+
+
+
+@media(min-width:1440px){
+
+  .feature-content{
+    width: 500px;
+  }
+  .about{
+    padding-left: 50px;
+  }
+
+  .image a{
+    font-size: 5.5rem;
+    position: relative;
+    top: -270px;
+    left: 230px;
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+    
+  }
+
+  .icon-content{
+    width: 230px;
+    height: 190px;
+    background-color: #ffffff;
+    margin: 50px;
+    
+    
+  }
+
+  .ankar{
+    align-content: center;
+    position: relative;
+    top: -20px;
+    left: 75px;
+  }
+
+  .feature{
+    font-size: 4.4rem;
+  }
+
+  .image{
+    width: 1500px;
+    padding-top: 20px;
+  }
+
+  .mete{
+    width: 380px;
+    
+
+  }
+
+  .choose{
+    height: 400px;
+   
+  }
+  .choose1{
+    height: 350px;
+   }
+
+  .choose button{
+   
+    margin-left: 250px;
+  }
+
+  .welcome{
+    padding-left: 35px;
+  }
+
+  .icon{
+    height: 400px;
+    background-color: #f1f7fc;
+  }
+  .ankar{
+    align-content: center;
+    position: relative;
+    top: -20px;
+    left: 90px;
+  }
+
+  .tex-btn{
+  
+    padding-left: 600px;
+    
+  }
+}
