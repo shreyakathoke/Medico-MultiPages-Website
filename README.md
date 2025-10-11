@@ -22,7 +22,7 @@ This multi-page website is designed for a health, wellness, or pharmaceutical bu
 ## 🖼️ Screenshots
 
 ### 🏠 Home Page
-![Home Page](screenshots/homepage.png)
+![Home Page](screenshots/home.png)
 
 ---
 
@@ -60,5 +60,6 @@ git clone https://github.com/shreyakathoke/Remede-MultiPage-Website.git
 cd Remede-MultiPage-Website
 
 # Open index.html in your browser
+
 
 
