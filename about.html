@@ -230,8 +230,8 @@
               </div>
         </div>
         
-        <section class="text-center">
-            <small>&Copyright Medilab</small>
+        <section class="text-center pb-4">
+            <small class="text-center"> &copyright 2025 Medilab</small>
         </section>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
@@ -242,5 +242,38 @@
     
     
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- ✅ Continuous Loop Counter Script -->
+  <script>
+  $(document).ready(function(){
+    // Function to animate each counter infinitely
+    function animateCounter($element, countTo) {
+      $element.text('0'); // start from 0
+      $({ countNum: 0 }).animate(
+        { countNum: countTo },
+        {
+          duration: 2000, // speed of count
+          easing: 'linear',
+          step: function () {
+            $element.text(Math.floor(this.countNum));
+          },
+          complete: function () {
+            // restart counting after completion
+            animateCounter($element, countTo);
+          }
+        }
+      );
+    }
+
+    // Apply animation to all counters in section
+    $('.icon-content h4').each(function() {
+      var $this = $(this);
+      var countTo = parseInt($this.text());
+      animateCounter($this, countTo);
+    });
+  });
+  </script>
+
 </body>
 </html>

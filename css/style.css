@@ -320,7 +320,7 @@ font-size: 2.5rem;
   cursor: pointer;
   padding: 20px;
   transition: border-color 0.3s ease;
-  box-shadow: 7px 7px 10px 10px  rgb(203, 215, 237);
+  box-shadow: 2px 2px 2px 2px  rgb(203, 215, 237);
   
   
 }
@@ -539,7 +539,7 @@ footer{
   border: 1px solid rgb(182, 176, 176);
   border-radius: 10px;
   margin-bottom: 70px;
-  box-shadow:5px 5px 5px 2px #a3ccf0;
+  border: 2px 2px 2px #a7bfd6;
 }
 
 .testimonal2{
@@ -550,7 +550,7 @@ footer{
   border: 1px solid rgb(182, 176, 176);
   border-radius: 10px;
   margin-bottom: 70px;
-  box-shadow:5px 5px 5px 2px #a3ccf0;
+  border: 2px 2px 2px #a7cef2;
 }
 textarea{
   width: 100%;
